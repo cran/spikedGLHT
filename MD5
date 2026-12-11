@@ -1,0 +1,11 @@
+4ac0ea128d33c3c1f9f1768088ad4989 *DESCRIPTION
+bf23634351becc31d6e5bccb02f81ce1 *NAMESPACE
+9a43323df38414672a2297f2f54e126d *R/covariance.R
+b419fa00bfcc0dec99f9a918f304d699 *R/test.R
+85f094f495e2d02d1f9385ff6e94c2ac *R/weights.R
+85cf619f83cab34791449e6eb64bc524 *README.md
+21c9401b8c07f38d762ade4612fc4ffe *build/partial.rdb
+8a48c42ce0064fae24a077062ca3ac39 *inst/CITATION
+728411e36c18e13065f30285ec324a14 *inst/examples/empirical-size.R
+5eae4e8a7468354d06f06f7d1c554c25 *man/spiked_glht.Rd
+18a6fc2c33809468afa613dc91d5d1c4 *tests/core.R
